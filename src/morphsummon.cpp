@@ -5,6 +5,7 @@
 #include "Chat.h"
 #include "Config.h"
 #include "GameTime.h"
+#include "ObjectMgr.h"
 #include "Pet.h"
 #include "Player.h"
 #include "ScriptedCreature.h"
