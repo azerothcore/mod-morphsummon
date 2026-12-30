@@ -4,6 +4,7 @@
 
 #include "Chat.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "GameTime.h"
 #include "ObjectMgr.h"
 #include "Pet.h"
