@@ -6,6 +6,7 @@
 #include "Config.h"
 #include "DatabaseEnv.h"
 #include "GameTime.h"
+#include "Group.h"
 #include "ObjectMgr.h"
 #include "Pet.h"
 #include "Player.h"
